@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wisening Week | O tabără creată de tineri, pentru tineri</title>
+  <meta name="description" content="Wisening Week este tabăra de vară din Târgu Lăpuș, Maramureș, creată de tineri pentru tineri: dezbateri, sport, scurtmetraje, drumeții și prietenii pe viață.">
+
+  <!-- Google Fonts: Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="bg-black text-white">
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top navbar-wisening" aria-label="Navigare principală">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="index.html">
+        <img src="IMG/logos-imgs/wisening-logo.webp" alt="Logo Wisening Week" width="40" height="40" class="navbar-logo">
+        <span class="brand-text">WISENING WEEK</span>
+      </a>
+
+      <button
+        class="navbar-toggler navbar-toggler-custom"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Deschide meniul de navigare">
+        <img src="IMG/logos-imgs/hamburger-menu.svg" alt="" width="24" height="24" class="hamburger-icon" aria-hidden="true">
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto text-center text-lg-start py-3 py-lg-0">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="about.html">Despre Wisening Week</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#editions">Ediții</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="organizers.html">Organizatori</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 1. HERO SECTION (5-IMAGE SLIDER WITH FULL OVERLAY) -->
+    <header class="hero-section bg-black">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4500">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imaginea 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Imaginea 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Imaginea 3"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Imaginea 4"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Imaginea 5"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="IMG/hero-imgs/hero-img1.webp" fetchpriority="high" class="d-block w-100 hero-carousel-img" alt="Participanții Wisening Week în tabără">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/hero-imgs/hero-img2.webp" loading="lazy" class="d-block w-100 hero-carousel-img" alt="Activități de echipă la Wisening Week">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/hero-imgs/hero-img3.webp" loading="lazy" class="d-block w-100 hero-carousel-img" alt="Ateliere creative în aer liber">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/hero-imgs/hero-img4.webp" loading="lazy" class="d-block w-100 hero-carousel-img" alt="Drumeții și provocări în Maramureș">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/hero-imgs/hero-img5.webp" loading="lazy" class="d-block w-100 hero-carousel-img" alt="Momente de seară la Wisening Week">
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Înapoi</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Înainte</span>
+        </button>
+      </div>
+
+      <!-- Dark Gradient Overlay + Floating Title & CTA -->
+      <div class="hero-overlay">
+        <div class="hero-content text-center">
+          <h1 class="hero-title mb-4">Wisening Week: O tabără creată de tineri, pentru tineri</h1>
+          <a href="about.html" class="btn btn-bw-white">Descoperă tabăra</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. WHAT YOU'LL EXPERIENCE (6 ZIGZAG FEATURE BLOCKS) -->
+    <section class="bg-black text-white py-5 section-divider" aria-labelledby="experience-heading">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <h2 id="experience-heading" class="section-heading text-uppercase">Ce vei experimenta</h2>
+          <p class="section-subtitle mt-2 mb-0">O săptămână plină de aventură, creativitate și amintiri pe viață.</p>
+        </div>
+
+        <!-- 1. Debate (Image Left / Text Right) -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-md-6">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-debate.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Jocuri interactive și dezbateri">
+            </div>
+          </div>
+          <div class="col-md-6 ps-md-4">
+            <span class="feature-number">01</span>
+            <h3 class="feature-title text-uppercase mb-3">Prietenii &amp; Dezbateri</h3>
+            <p class="feature-text mb-0">Leagă prietenii noi prin jocuri interactive și învață să îți exprimi opinia în cadrul dezbaterilor.</p>
+          </div>
+        </div>
+
+        <!-- 2. Sport (Image Right / Text Left) -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-md-6 order-md-2">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-sport.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Sporturi și spirit de echipă">
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1 pe-md-4">
+            <span class="feature-number">02</span>
+            <h3 class="feature-title text-uppercase mb-3">Sport &amp; Spirit de Echipă</h3>
+            <p class="feature-text mb-0">Încearcă sporturi noi și dezvoltă-ți atât spiritul de echipă, cât și abilitățile fizice.</p>
+          </div>
+        </div>
+
+        <!-- 3. Film (Image Left / Text Right) -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-md-6">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-film.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Atelier de scurtmetraj și echipă de producție">
+            </div>
+          </div>
+          <div class="col-md-6 ps-md-4">
+            <span class="feature-number">03</span>
+            <h3 class="feature-title text-uppercase mb-3">Producție de Scurtmetraj</h3>
+            <p class="feature-text mb-0">Învață cum să realizezi un scurtmetraj, cum să interpretezi un personaj, cum să scrii un scenariu și care sunt rolurile dintr-o echipă de producție.</p>
+          </div>
+        </div>
+
+        <!-- 4. Trip (Image Right / Text Left) -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-md-6 order-md-2">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-trip.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Drumeții tematice cu provocări și personaje">
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1 pe-md-4">
+            <span class="feature-number">04</span>
+            <h3 class="feature-title text-uppercase mb-3">Drumeții cu Provocări</h3>
+            <p class="feature-text mb-0">Participă la drumeții pline de umor și provocări, unde personaje neașteptate te întâmpină pe parcursul traseului.</p>
+          </div>
+        </div>
+
+        <!-- 5. Food (Image Left / Text Right) -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5">
+          <div class="col-md-6">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-food.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Provocări culinare în echipă">
+            </div>
+          </div>
+          <div class="col-md-6 ps-md-4">
+            <span class="feature-number">05</span>
+            <h3 class="feature-title text-uppercase mb-3">Provocări Culinare</h3>
+            <p class="feature-text mb-0">Pune-ți la încercare abilitățile de bucătar și colaborează în echipă pentru a pregăti preparate exotice și deserturi complexe.</p>
+          </div>
+        </div>
+
+        <!-- 6. Booth (Image Right / Text Left) -->
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-md-6 order-md-2">
+            <div class="feature-img-wrap">
+              <img src="IMG/zigzag-imgs/zigzag-img-booth.webp" loading="lazy" class="img-fluid w-100 feature-img" alt="Booth-uri interactive și Wisening Points">
+            </div>
+          </div>
+          <div class="col-md-6 order-md-1 pe-md-4">
+            <span class="feature-number">06</span>
+            <h3 class="feature-title text-uppercase mb-3">Booth-uri &amp; Wisening Points</h3>
+            <p class="feature-text mb-0">Participă la booth-uri interactive și acumulează Wisening Points pentru a câștiga premii originale.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PREVIOUS EDITIONS SHOWCASE (FULL-IMAGE ROUNDED CARDS + 2027 TEASER) -->
+    <section class="bg-black text-white py-5 section-divider" aria-labelledby="editions-heading">
+      <div id="editions" class="container py-lg-4">
+        <div class="text-center mb-5">
+          <h2 id="editions-heading" class="section-heading text-uppercase">Edițiile anterioare</h2>
+          <p class="section-subtitle mt-2 mb-0">Alege o ediție pentru a retrăi momentele care au definit comunitatea noastră.</p>
+        </div>
+
+        <!-- 3 Clickable Full-Bleed Cards (2026, 2025, 2024) -->
+        <div class="row g-4">
+          <!-- Wisening Week 2026 -->
+          <div class="col-md-4">
+            <a href="ww2026.html" class="edition-card" aria-label="Vezi ediția Wisening Week 2026">
+              <img src="IMG/edition-imgs/ww26-hero-img.webp" loading="lazy" class="edition-card-bg" alt="Wisening Week 2026">
+              <div class="edition-card-overlay"></div>
+              <div class="edition-card-logo-wrap">
+                <img src="IMG/edition-imgs/ww26-logo-alb.webp" loading="lazy" class="edition-card-logo" alt="Logo Wisening Week 2026">
+              </div>
+            </a>
+          </div>
+
+          <!-- Wisening Week 2025 -->
+          <div class="col-md-4">
+            <a href="ww2025.html" class="edition-card" aria-label="Vezi ediția Wisening Week 2025">
+              <img src="IMG/edition-imgs/ww25-hero-img.webp" loading="lazy" class="edition-card-bg" alt="Wisening Week 2025">
+              <div class="edition-card-overlay"></div>
+              <div class="edition-card-logo-wrap">
+                <img src="IMG/edition-imgs/ww25-logo-alb.webp" loading="lazy" class="edition-card-logo" alt="Logo Wisening Week 2025">
+              </div>
+            </a>
+          </div>
+
+          <!-- Wisening Week 2024 -->
+          <div class="col-md-4">
+            <a href="ww2024.html" class="edition-card" aria-label="Vezi ediția Wisening Week 2024">
+              <img src="IMG/edition-imgs/ww24-hero-img.webp" loading="lazy" class="edition-card-bg" alt="Wisening Week 2024">
+              <div class="edition-card-overlay"></div>
+              <div class="edition-card-logo-wrap">
+                <img src="IMG/edition-imgs/ww24-logo-alb.webp" loading="lazy" class="edition-card-logo" alt="Logo Wisening Week 2024">
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CAMP LOCATION (GOOGLE MAPS EMBED) -->
+    <section class="bg-black text-white py-5 section-divider" aria-labelledby="location-heading">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-5">
+            <h2 id="location-heading" class="section-heading text-uppercase mb-3">Locația taberei</h2>
+            <p class="fs-5 mb-3">Wisening Week se desfășoară în <strong>Târgu Lăpuș, Maramureș,</strong> un cadru natural ideal pentru drumeții, activități sportive și ateliere în aer liber.</p>
+            <p class="mb-0">Spațiile de lucru, terenurile și traseele din zonă ne permit să combinăm energia competițiilor cu liniștea și frumusețea Țării Lăpușului.</p>
+          </div>
+          <div class="col-lg-7">
+            <iframe
+              class="map-frame w-100"
+              width="100%"
+              height="400"
+              title="Harta locației Wisening Week - Târgu Lăpuș, Maramureș"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Targu+Lapus,+Maramures,+Romania&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TESTIMONIALS -->
+    <section class="bg-black text-white py-5 section-divider" aria-labelledby="testimonials-heading">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <h2 id="testimonials-heading" class="section-heading text-uppercase">Părerile participanților</h2>
+          <p class="section-subtitle mt-2 mb-0">Ce spun tinerii care au trăit experiența Wisening Week.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <blockquote class="card bw-card-dark bg-black text-white h-100 p-4 mb-0">
+              <p class="fs-5 mb-4">„Wisening Week a fost o experiență super faină, plină de distracție și momente de neuitat. Mi-a plăcut că am putut participa la activități interesante pe care nu le-am mai făcut. Aș recomanda această tabără oricui își dorește să iasă din zona de confort și își dorește să încerce lucruri noi.”</p>
+              <footer class="mt-auto pt-3 border-top border-white">
+                <strong>China Ștefan</strong><br>
+                <span>Participant, Ediția 2024</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="col-md-4">
+            <blockquote class="card bw-card-dark bg-black text-white h-100 p-4 mb-0">
+              <p class="fs-5 mb-4">„Dezbaterile m-au ajutat să vorbesc mult mai sigur în fața colegilor, iar drumeția cu personajele surpriză a fost plină de râsete de la început până la final.”</p>
+              <footer class="mt-auto pt-3 border-top border-white">
+                <strong>Preda Antoniu</strong><br>
+                <span>Participant, Ediția 2025</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="col-md-4">
+            <blockquote class="card bw-card-dark bg-black text-white h-100 p-4 mb-0">
+              <p class="fs-5 mb-4">„Încă din prima zi intri într-un ritm care te prinde și te scoate din rutină. Competiția pe Wisening Points și provocările culinare ne-au unit ca echipă.”</p>
+              <footer class="mt-auto pt-3 border-top border-white">
+                <strong>Silvestra Eugenia</strong><br>
+                <span>Participantă, Ediția 2026</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER (#contact) -->
+  <footer id="contact" class="footer-wisening bg-black text-white py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-4">
+          <h2 class="h5 text-uppercase mb-3">Wisening Week</h2>
+          <p class="mb-0">Târgu Lăpuș, Maramureș, România<br>O tabără creată de tineri, pentru tineri.</p>
+        </div>
+
+        <div class="col-md-4">
+          <h2 class="h5 text-uppercase mb-3">Contact</h2>
+          <p class="mb-1">Telefon: <a href="tel:+40787654995">0787 654 995</a></p>
+          <p class="mb-0">Email: <a href="mailto:wiseningclub@gmail.com">wiseningclub@gmail.com</a></p>
+        </div>
+
+        <div class="col-md-4 text-md-end">
+          <h2 class="h5 text-uppercase mb-3">Social Media</h2>
+          <div class="d-flex gap-3 justify-content-md-end">
+            <a href="https://www.instagram.com/wiseningofficial/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram Wisening Official">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/wiseningclub" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook Wisening Club">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@wiseningclub" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube Wisening Club">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center pt-4 mt-4 border-top border-white">
+        <p class="mb-0 small">© 2026 Wisening Club. Toate drepturile rezervate.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="scripts/script.js"></script>
+</body>
+</html>
